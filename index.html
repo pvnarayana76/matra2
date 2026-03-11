@@ -1,0 +1,15 @@
+<style>
+    /* ... previous styles ... */
+
+    .shake {
+        animation: shake 0.4s;
+        border-color: #ef4444 !important; /* Red border on error */
+        background: rgba(239, 68, 68, 0.2) !important;
+    }
+
+    @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-10px); }
+        75% { transform: translateX(10px); }
+    }
+</style>
